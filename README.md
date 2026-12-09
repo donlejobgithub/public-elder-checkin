@@ -41,4 +41,4 @@ If you need assistance, have feedback, or would like to report an issue, please 
 If you need assistance, have feedback, or would like to request account deletion, please email us directly:
 
 * **Support Email:** [eldercheckin.daily@gmail.com](mailto:eldercheckin.daily@gmail.com)
-* **Privacy Policy:** [Read our Privacy Policy](https://github.com/donlejobgithub/public-elder-checkin/blob/main/README.md)
+* **Privacy Policy:** [Read our Privacy Policy](https://github.com/donlejobgithub/public-elder-checkin/blob/main/PRIVACY_POLICY.md)
