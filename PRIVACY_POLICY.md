@@ -59,4 +59,4 @@ We may update this Privacy Policy from time to time. Any changes will be posted 
 8. Contact Us
 If you have any questions about this Privacy Policy or wish to request data deletion, please contact us through our email:
 
-* **Support Email:** [your-email@example.com](mailto:eldercheckin.daily@gmail.com)
+* **Support Email:** [eldercheckin.daily@gmail.com](mailto:eldercheckin.daily@gmail.com)
