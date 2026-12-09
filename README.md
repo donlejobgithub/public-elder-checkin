@@ -36,6 +36,9 @@ You can delete your account directly inside the app's **Profile** screen, or ema
 
 If you need assistance, have feedback, or would like to report an issue, please reach out to us:
 
-* **Support Email:** donlejob@gmail.com
-* **GitHub Issues:** [Submit a Support Request](https://github.com)
-* **Privacy Policy:** [Read our Privacy Policy](https://github.com)
+## 📬 Contact Support
+
+If you need assistance, have feedback, or would like to request account deletion, please email us directly:
+
+* **Support Email:** [your-email@example.com](mailto:eldercheckin.daily@gmail.com)
+* **Privacy Policy:** [Read our Privacy Policy](https://github.com/donlejobgithub/public-elder-checkin/blob/main/README.md)
