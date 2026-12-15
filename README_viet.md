@@ -32,8 +32,10 @@ Dành Cho Người Quản Lý & Người Thân (Host & Monitor)
 
 🔒 Quyền Riêng Tư & Điều Khoản
 
-• Chính Sách Quyền Riêng Tư (Tiếng Việt): [PRIVACY_POLICY_VI.md](https://github.com/donlejobgithub/public-elder-checkin/blob/main/PRIVACY_POLICY_viet.md)
-• Chính Sách Quyền Riêng Tư (Tiếng Anh): [PRIVACY_POLICY.md](https://github.com/donlejobgithub/public-elder-checkin/blob/main/PRIVACY_POLICY.md)
+• Chính Sách Quyền Riêng Tư (Tiếng Việt): [PRIVACY_POLICY_VI.md](https://raw.githubusercontent.com/donlejobgithub/public-elder-checkin/refs/heads/main/PRIVACY_POLICY_viet.md)
+
+• Chính Sách Quyền Riêng Tư (Tiếng Anh): [PRIVACY_POLICY.md](https://raw.githubusercontent.com/donlejobgithub/public-elder-checkin/refs/heads/main/PRIVACY_POLICY.md)
+
 • Điều Khoản Sử Dụng (Apple Standard EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 
 💬 Hỗ Trợ & Liên Hệ
